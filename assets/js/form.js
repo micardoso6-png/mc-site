@@ -1,4 +1,4 @@
-// Formulário de orçamento: Netlify Forms (guarda + aviso WhatsApp) + FormSubmit (email com Responder = cliente)
+// Formulário de orçamento: Netlify Forms (guarda, envia email com Responder = cliente, e aviso WhatsApp)
 (function () {
   var form = document.querySelector('form[name="orcamento"]');
   if (!form) return;
@@ -17,24 +17,6 @@
     btn.textContent = busy ? 'A enviar…' : 'Pedir orçamento';
   }
 
-  // Email para geral@ via FormSubmit (o "Responder" vai direto ao cliente, campo "email")
-  function sendEmail(data) {
-    var fd = new FormData();
-    var get = function (k) { return (data.get(k) || '').toString(); };
-    fd.append('_subject', get('subject'));
-    fd.append('_template', 'table');
-    fd.append('_captcha', 'false');
-    fd.append('Nome', (get('nome') + ' ' + get('sobrenome')).trim());
-    fd.append('email', get('email'));
-    fd.append('Telefone', get('telefone') || '—');
-    fd.append('Localidade', get('localidade'));
-    fd.append('Data do evento', get('data_evento'));
-    fd.append('Mensagem', get('mensagem'));
-    return fetch('https://formsubmit.co/ajax/geral@grupomcmusic.com', {
-      method: 'POST', body: fd, headers: { 'Accept': 'application/json' }
-    }).then(function (r) { if (!r.ok) throw new Error('FormSubmit HTTP ' + r.status); return true; });
-  }
-
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var data = new FormData(form);
@@ -42,16 +24,12 @@
     data.set('subject', '📩 Pedido de orçamento – Site MC Music' + (nome ? ' (' + nome + ')' : ''));
     setBusy(true);
 
-    var netlify = fetch('/', {
+    fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams(data).toString()
-    }).then(function (res) { if (!res.ok) throw new Error('Netlify HTTP ' + res.status); return true; });
-    var email = sendEmail(data);
-
-    Promise.allSettled([netlify, email]).then(function (r) {
-      r.forEach(function (x) { if (x.status === 'rejected') console.warn(x.reason); });
-      if (r[0].status === 'rejected' && r[1].status === 'rejected') throw new Error('Envio falhou');
+    }).then(function (res) {
+      if (!res.ok) throw new Error('Netlify HTTP ' + res.status);
       form.reset();
       openPopup();
     }).catch(function (err) {
