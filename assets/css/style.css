@@ -1,0 +1,203 @@
+/* =========================================================
+   MC Music — estilo "vidro fosco" (v3)
+   Cores do logótipo: magenta + azul
+   ========================================================= */
+:root{
+  --pink:#ff4fd8;
+  --pink-2:#e23cbf;
+  --blue:#3fa9f5;
+  --violet:#7b5cff;
+  --ink:#ffffff;
+  --muted:#d6d0f0;
+  --bg-1:#3a1d78;
+  --bg-2:#2a2a86;
+  --bg-3:#18568f;
+
+  --glass-bg:rgba(255,255,255,.10);
+  --glass-bg-strong:rgba(255,255,255,.16);
+  --glass-border:rgba(255,255,255,.22);
+  --glass-blur:blur(20px) saturate(170%);
+  --glass-shadow:0 1px 0 rgba(255,255,255,.28) inset, 0 18px 40px rgba(15,5,45,.35);
+
+  --radius:22px;
+  --grad:linear-gradient(135deg,var(--pink) 0%,var(--violet) 55%,var(--blue) 100%);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html{background:linear-gradient(160deg,var(--bg-1) 0%,var(--bg-2) 45%,var(--bg-3) 100%);background-color:var(--bg-2);min-height:100%}
+body{
+  margin:0;font-family:Montserrat,system-ui,-apple-system,sans-serif;color:var(--ink);line-height:1.55;
+  background:transparent;min-height:100vh;overflow-x:hidden;position:relative;
+}
+/* luzes de palco desfocadas no fundo */
+.bg-glow{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 900px at 0% 30%,rgba(255,79,216,.35),transparent 60%),
+    radial-gradient(800px 800px at 100% 55%,rgba(63,169,245,.35),transparent 60%),
+    radial-gradient(1000px 700px at 40% 90%,rgba(123,92,255,.35),transparent 60%);
+  filter:blur(10px)}
+a{color:#fff;text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.container{width:min(1140px,92%);margin:auto}
+h1,h2,h3{line-height:1.15}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin:.2rem 0 1rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:brightness(1.25)}
+
+/* ---------- Vidro fosco ---------- */
+.glass{
+  background:var(--glass-bg);
+  border:1px solid var(--glass-border);
+  -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+  box-shadow:var(--glass-shadow);
+}
+
+/* ---------- Botões ---------- */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font:inherit;font-weight:700;letter-spacing:.01em;color:#fff;cursor:pointer;
+  padding:14px 26px;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease, filter .2s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(-120%);transition:transform .7s ease}
+.btn:hover::after{transform:translateX(120%)}
+.btn-primary{background:linear-gradient(135deg,rgba(255,79,216,.92),rgba(123,92,255,.92) 55%,rgba(63,169,245,.92));
+  box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 12px 30px rgba(226,60,191,.35)}
+.btn-primary:hover{box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 16px 38px rgba(226,60,191,.5)}
+.btn-glass{background:rgba(255,255,255,.14);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 10px 26px rgba(15,5,45,.25)}
+.btn-glass:hover{background:rgba(255,255,255,.22)}
+.btn-sm{padding:10px 18px;font-size:.95rem}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+
+/* ---------- Cabeçalho ---------- */
+.nav{position:fixed;top:12px;left:0;right:0;z-index:40}
+.nav-inner{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:8px 10px 8px 16px;border-radius:999px;
+  background:rgba(40,20,90,.35)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand:hover{text-decoration:none}
+.brand .logo{height:46px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-weight:800;font-size:1.05rem}
+.brand-text span:last-child{font-size:.78rem;color:var(--muted)}
+.menu{display:flex;gap:6px;align-items:center}
+.menu a:not(.btn){padding:9px 14px;border-radius:999px;font-weight:500;transition:background .2s}
+.menu a:not(.btn):hover{background:rgba(255,255,255,.14);text-decoration:none}
+#nav-toggle{display:none}
+.hamburger{display:none;width:44px;height:44px;border-radius:50%;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer;background:rgba(255,255,255,.12)}
+.hamburger span{display:block;width:20px;height:2px;background:#fff;border-radius:2px}
+
+/* ---------- Slider ---------- */
+.slider{position:relative}
+.slides{position:relative;overflow:hidden;height:100vh;min-height:560px}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease, transform 8s ease;filter:saturate(115%) brightness(1.05)}
+.slides img.active{opacity:1;transform:scale(1.03)}
+.slides::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(to top,rgba(29,18,70,.85) 0%,rgba(29,18,70,.15) 45%,rgba(29,18,70,.25) 100%)}
+.hero-caption{position:absolute;left:0;right:0;bottom:96px;z-index:3}
+.hero-card{max-width:560px;padding:28px 30px;border-radius:28px;background:rgba(40,20,90,.28)}
+.hero-card h1{font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:800;margin:0 0 .6rem}
+.hero-card p{margin:0 0 1.3rem;color:#f1edff;font-size:1.08rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.slider-controls{position:absolute;inset:auto 0 26px 0;display:flex;align-items:center;justify-content:space-between;z-index:3}
+.control{width:46px;height:46px;border-radius:50%;color:#fff;font-size:18px;cursor:pointer;transition:background .2s, transform .2s}
+.control:hover{background:var(--glass-bg-strong);transform:scale(1.06)}
+.dots{display:flex;gap:8px;padding:8px 12px;border-radius:999px}
+.dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.45);cursor:pointer;transition:width .25s, background .25s}
+.dots button.active{width:24px;border-radius:999px;background:#fff}
+
+/* ---------- Secções ---------- */
+.section{padding:88px 0}
+.grid.two{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center}
+.grid.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{padding:32px;border-radius:var(--radius)}
+.card p{color:#f1edff}
+.features{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.chip{display:flex;gap:10px;align-items:center;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.08);font-weight:500}
+.video-box{padding:12px;border-radius:var(--radius);animation:float 8s ease-in-out infinite}
+.video-box video{display:block;width:100%;border-radius:14px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ---------- Redes ---------- */
+.socials{text-align:center}
+.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:20px}
+.social{display:flex;flex-direction:column;align-items:center;gap:12px;padding:26px 12px;border-radius:var(--radius);font-weight:600;transition:transform .25s ease, background .25s ease, box-shadow .25s ease}
+.social img{width:96px;height:96px;transition:transform .25s ease}
+.social:hover{text-decoration:none;transform:translateY(-6px);background:var(--glass-bg-strong);box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 24px 48px rgba(15,5,45,.4)}
+.social:hover img{transform:scale(1.08)}
+
+/* ---------- Formulário ---------- */
+.form{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}
+.form-intro p{color:#f1edff}
+.alt-contact{color:var(--muted)!important}
+.alt-contact a{text-decoration:underline}
+.form-box{padding:28px;border-radius:26px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:.88rem;font-weight:500;color:#efeaff}
+.form-box input:not([type=checkbox]),.form-box textarea{
+  width:100%;font:inherit;font-size:16px;color:#fff;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;
+  padding:13px 15px;outline:none;transition:border-color .2s, box-shadow .2s, background .2s}
+.form-box input::placeholder,.form-box textarea::placeholder{color:rgba(255,255,255,.55)}
+.form-box input:hover,.form-box textarea:hover{border-color:rgba(255,255,255,.35)}
+.form-box input:focus,.form-box textarea:focus{background:rgba(255,255,255,.13);border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,79,216,.22)}
+.form-box textarea{resize:vertical}
+input[type="date"]{color-scheme:dark}
+.consent{display:flex;align-items:center;gap:10px;margin:6px 0 18px;font-size:.9rem;color:#efeaff}
+.consent input{width:18px;height:18px;accent-color:var(--pink);flex-shrink:0}
+.form-box .btn{width:100%}
+.hp{display:none}
+
+/* ---------- Rodapé ---------- */
+.footer{margin-top:20px;padding:44px 0;background:rgba(20,10,50,.35);border-top:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+.footer h3{font-size:1rem;margin:0 0 .6rem}
+.footer p{color:var(--muted);margin:0}
+.footer .logo{max-height:120px;width:auto;margin-bottom:8px}
+
+/* ---------- WhatsApp ---------- */
+.whats{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;
+  border:3px solid rgba(255,255,255,.55);box-shadow:0 12px 30px rgba(37,211,102,.45);transition:transform .2s}
+.whats:hover{transform:scale(1.07)}
+
+/* ---------- Popup ---------- */
+#successPopup{display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:1.5rem;background:rgba(20,10,50,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#successPopup.open{display:flex;animation:popIn .25s ease-out}
+.popup-inner{max-width:400px;width:100%;text-align:center;padding:28px 24px 24px;border-radius:26px;background:rgba(60,30,120,.45)}
+.popup-logo{max-width:120px;margin:0 auto 10px;display:block}
+.popup-inner h3{font-size:1.4rem;margin:.2rem 0 .5rem}
+.popup-inner p{margin:0 0 18px;color:#f1edff}
+@keyframes popIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+
+/* ---------- Animação de entrada ---------- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease, transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ---------- Telemóvel ---------- */
+@media(max-width:900px){
+  .nav{top:8px}
+  .nav-inner{border-radius:24px;padding:8px 8px 8px 12px}
+  .brand .logo{height:40px}
+  .brand-text span:last-child{display:none}
+  .hamburger{display:flex}
+  .menu{position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;padding:12px;border-radius:22px;
+    background:rgba(40,20,90,.75);border:1px solid var(--glass-border);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);box-shadow:var(--glass-shadow);
+    opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s, transform .2s, visibility .2s}
+  .menu .btn{margin-top:6px}
+  #nav-toggle:checked ~ .menu{opacity:1;visibility:visible;transform:none}
+  .slides{height:92vh}
+  .hero-caption{bottom:88px}
+  .hero-card{padding:22px}
+  .hero-card .btn{padding:12px 18px;font-size:.95rem}
+  .slider-controls{padding-right:66px}
+  .grid.two,.form,.grid.three{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:0}
+  .social-grid{grid-template-columns:1fr 1fr}
+  .section{padding:64px 0}
+  .card,.form-box{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

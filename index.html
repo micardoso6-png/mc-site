@@ -1,135 +1,116 @@
-<!DOCTYPE html>
-<html lang="pt-PT">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MC Music — Banda ao Vivo</title>
-  <meta name="description" content="MC Music — espetáculos ao vivo, eventos corporativos e festas. Som, luz e energia em palco.">
-  <meta property="og:title" content="MC Music — Banda ao Vivo">
-  <meta property="og:description" content="Shows ao vivo em Portugal. Contactos, redes sociais e pedidos de orçamento.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/slide1.svg">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/slide1.svg" as="image">
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="#home" class="logo">MC<span>Music</span></a>
-      <input type="checkbox" id="menu-toggle" aria-label="Abrir menu">
-      <label for="menu-toggle" class="burger" aria-hidden="true">☰</label>
-      <nav>
-        <a href="#home">Início</a>
-        <a href="#sobre">Quem somos</a>
-        <a href="#contactos">Contactos</a>
-        <a href="#orcamento" class="btn">Pedido de Orçamento</a>
-      </nav>
+<!doctype html>
+<html lang="pt-PT"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MC Music — Banda para festas, arraiais e eventos | Viseu</title>
+<meta name="description" content="MC Music: banda portuguesa de Viseu para festas, arraiais e eventos corporativos. Músicos, bailarinas, palco móvel, LED wall, som e luz próprios. Peça orçamento.">
+<link rel="canonical" href="https://grupomcmusic.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grupomcmusic.com/">
+<meta property="og:title" content="MC Music — Shows ao vivo para festas, arraiais e eventos">
+<meta property="og:description" content="Banda com músicos, bailarinas, palco móvel, LED wall, som e luz próprios. Peça já o seu orçamento.">
+<meta property="og:image" content="https://grupomcmusic.com/assets/img/slide1.jpg">
+<meta property="og:locale" content="pt_PT">
+<meta name="theme-color" content="#1d1240">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"MC Music","url":"https://grupomcmusic.com/","logo":"https://grupomcmusic.com/assets/img/logo-footer@2x.png","image":"https://grupomcmusic.com/assets/img/slide1.jpg","genre":["Pimba","Pop","Rock"],"email":"geral@grupomcmusic.com","telephone":"+351933720090","address":{"@type":"PostalAddress","streetAddress":"Travessa da Várzea","postalCode":"3500-886","addressLocality":"Viseu","addressCountry":"PT"},"sameAs":["https://www.facebook.com/grupomcmusic","https://www.instagram.com/grupo_mc_music","https://www.youtube.com/@GrupoMCMusic","https://www.tiktok.com/@grupomcmusic"]}
+</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="nav"><div class="container nav-inner glass">
+  <a class="brand" href="#slider">
+    <img src="assets/img/logo-nav.png" srcset="assets/img/logo-nav@2x.png 2x, assets/img/logo-nav@3x.png 3x" alt="MC Music" class="logo" loading="eager">
+    <div class="brand-text"><span class="brand-name">MC Music</span><span>Shows ao vivo com energia, som e luz profissionais.</span></div>
+  </a>
+  <input id="nav-toggle" type="checkbox" aria-label="Abrir menu"><label for="nav-toggle" class="hamburger" aria-hidden="true"><span></span><span></span><span></span></label>
+  <nav class="menu" aria-label="Menu principal"><a href="#slider">Fotos</a><a href="#quem-somos">Quem somos</a><a href="#redes">Redes</a><a href="#contactos">Contactos</a><a href="#orcamento" class="btn btn-primary btn-sm">Pedir orçamento</a></nav>
+</div></header>
+
+<section id="slider" class="slider fullvh">
+  <div class="slides fade">
+    <img src="assets/img/slide1.jpg" class="active" alt="MC Music em palco num espetáculo ao vivo" fetchpriority="high">
+    <img src="assets/img/slide2.jpg" alt="Concerto da MC Music com luzes de palco" loading="lazy">
+    <img src="assets/img/slide3.jpg" alt="Músicos da MC Music a atuar" loading="lazy">
+    <img src="assets/img/slide4.jpg" alt="Público num espetáculo da MC Music" loading="lazy">
+    <img src="assets/img/slide5.jpg" alt="Palco móvel e LED wall da MC Music" loading="lazy">
+    <img src="assets/img/slide6.jpg" alt="MC Music ao vivo numa festa" loading="lazy">
+  </div>
+  <div class="hero-caption container">
+    <div class="hero-card glass">
+      <h1>Banda para festas, arraiais e eventos</h1>
+      <p>Música ao vivo com músicos, bailarinas, palco móvel, som e luz próprios.</p>
+      <div class="hero-actions"><a href="#orcamento" class="btn btn-primary">Pedir orçamento</a><a href="https://wa.me/351933720090?text=Olá%20MC%20Music!%20Quero%20pedir%20orçamento%20para%20um%20evento." class="btn btn-glass" target="_blank" rel="noopener">WhatsApp</a></div>
     </div>
-  </header>
+  </div>
+  <div class="slider-controls container"><button class="control prev glass" aria-label="Foto anterior">&#10094;</button><div class="dots glass" aria-label="Indicadores"></div><button class="control next glass" aria-label="Foto seguinte">&#10095;</button></div>
+</section>
 
-  <main id="home">
-    <section class="hero" aria-label="Galeria de fotos">
-      <div class="carousel" aria-live="polite">
-        <div class="slide active"><img src="assets/slide1.svg" alt="MC Music ao vivo — foto 1"></div>
-        <div class="slide"><img src="assets/slide2.jpg?v=2" alt="MC Music ao vivo — foto 2"></div>
-        <div class="slide"><img src="assets/slide3.jpg?v=2" alt="MC Music ao vivo — foto 3"></div>
-        <div class="slide"><img src="assets/slide4.jpg?v=2" alt="MC Music ao vivo — foto 4"></div>
-        <div class="slide"><img src="assets/slide5.jpg?v=2" alt="MC Music ao vivo — foto 5"></div>
-        <button class="ctrl prev" aria-label="Anterior">‹</button>
-        <button class="ctrl next" aria-label="Seguinte">›</button>
-        <div class="dots" role="tablist" aria-label="Selecionar imagem da galeria"></div>
-      </div>
-    </section>
+<section id="quem-somos" class="section container grid two reveal">
+  <div class="card glass">
+    <span class="eyebrow">Quem somos</span>
+    <h2>Espetáculos ao vivo com produção própria</h2>
+    <p>A <strong>MC Music</strong> é uma banda portuguesa especializada em <em>espetáculos ao vivo</em> para festas, arraiais e eventos corporativos. Repertório moderno, equipa completa e produção técnica própria (som e luz).</p>
+    <ul class="features">
+      <li class="chip glass"><span aria-hidden="true">🎤</span> Repertório versátil: pimba, pop, rock e hits atuais</li>
+      <li class="chip glass"><span aria-hidden="true">💃</span> Músicos, bailarinas e técnicos qualificados</li>
+      <li class="chip glass"><span aria-hidden="true">💡</span> Palco móvel, LED wall e PA profissionais</li>
+    </ul>
+  </div>
+  <div class="video-box glass"><video controls muted playsinline preload="metadata" poster="assets/img/video-poster.jpg" aria-label="Vídeo da MC Music ao vivo"><source src="assets/video/video.mp4" type="video/mp4"></video></div>
+</section>
 
-    <section id="sobre" class="section">
-      <div class="container">
-        <h2>Quem somos</h2>
-        <p>
-          A <strong>MC Music</strong> é uma banda portuguesa especializada em
-          <em>espetáculos ao vivo</em> para festas, arraiais e eventos corporativos.
-          Trazemos um repertório moderno, produção técnica própria (som & luz) e uma
-          presença em palco que contagia.
-        </p>
-        <ul class="bullets">
-          <li>Reportório versátil: pop, rock, pimba, hits atuais e clássicos.</li>
-          <li>Equipa completa de músicos, bailarinas e técnicos.</li>
-          <li>Palco móvel, LED wall e sistemas de som profissionais.</li>
-        </ul>
-      </div>
-    </section>
+<section id="redes" class="section socials reveal"><div class="container">
+  <span class="eyebrow">Redes sociais</span>
+  <h2>Siga-nos nas redes</h2>
+  <div class="social-grid">
+    <a class="social glass" href="https://www.facebook.com/grupomcmusic" target="_blank" rel="noopener"><img src="assets/img/social/facebook.png" alt="" loading="lazy"><span>Facebook</span></a>
+    <a class="social glass" href="https://www.instagram.com/grupo_mc_music" target="_blank" rel="noopener"><img src="assets/img/social/instagram.png" alt="" loading="lazy"><span>Instagram</span></a>
+    <a class="social glass" href="https://www.youtube.com/@GrupoMCMusic" target="_blank" rel="noopener"><img src="assets/img/social/youtube.png" alt="" loading="lazy"><span>YouTube</span></a>
+    <a class="social glass" href="https://www.tiktok.com/@grupomcmusic" target="_blank" rel="noopener"><img src="assets/img/social/tiktok.png" alt="" loading="lazy"><span>TikTok</span></a>
+  </div>
+</div></section>
 
-    <section id="contactos" class="section alt">
-      <div class="container grid-2">
-        <div>
-          <h2>Contactos & Redes</h2>
-          <p>Fala connosco para datas, cachets e rider técnico.</p>
-          <p class="contact-lines">
-            <strong>Telefone/WhatsApp:</strong> <a href="https://wa.me/351900000000" target="_blank" rel="noopener">+351 900 000 000</a><br>
-            <strong>Email:</strong> <a href="mailto:booking@mcmusic.pt">booking@mcmusic.pt</a><br>
-            <strong>Instagram:</strong> <a href="https://instagram.com/mcmusic" target="_blank" rel="noopener">@mcmusic</a><br>
-            <strong>Facebook:</strong> <a href="https://facebook.com/mcmusic" target="_blank" rel="noopener">/mcmusic</a>
-          </p>
-          <p class="note">Substituir pelos links reais quando publicar.</p>
-        </div>
-        <div class="card">
-          <h3>Disponibilidade rápida</h3>
-          <p>Precisas de uma data específica? Vai direto ao formulário.</p>
-          <a class="btn wide" href="#orcamento">Pedir Orçamento</a>
-        </div>
-      </div>
-    </section>
+<section id="orcamento" class="section container form reveal">
+  <div class="form-intro">
+    <span class="eyebrow">Orçamento</span>
+    <h2>Pedir orçamento</h2>
+    <p>Indique a data, o local e o tipo de evento. Respondemos rapidamente.</p>
+    <p class="alt-contact">Prefere falar já? Ligue para o <a href="tel:+351933720090">933 720 090</a> ou envie mensagem por <a href="https://wa.me/351933720090" target="_blank" rel="noopener">WhatsApp</a>.</p>
+  </div>
+  <form class="form-box glass" name="orcamento" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="orcamento">
+    <input type="hidden" name="subject" value="📩 Pedido de orçamento – Site MC Music">
+    <p class="hp" hidden><label>Não preencher: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <div class="row"><div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" autocomplete="given-name" required></div><div class="field"><label for="sobrenome">Sobrenome</label><input id="sobrenome" name="sobrenome" autocomplete="family-name"></div></div>
+    <div class="row"><div class="field"><label for="localidade">Localidade *</label><input id="localidade" name="localidade" required></div><div class="field"><label for="data_evento">Data do evento *</label><input id="data_evento" type="date" name="data_evento" required></div></div>
+    <div class="row"><div class="field"><label for="telefone">Telefone (opcional)</label><input id="telefone" type="tel" name="telefone" placeholder="+351 ..." autocomplete="tel"></div><div class="field"><label for="email">E-mail *</label><input id="email" type="email" name="email" autocomplete="email" required></div></div>
+    <div class="field"><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Tipo de evento, horário, público previsto" required></textarea></div>
+    <label class="consent"><input type="checkbox" name="consentimento" value="sim" required> Autorizo o contacto para resposta ao meu pedido.</label>
+    <button type="submit" class="btn btn-primary">Pedir orçamento</button>
+  </form>
+</section>
 
-    <section id="orcamento" class="section">
-      <div class="container">
-        <h2>Pedido de Orçamento</h2>
-        <p>Preenche o formulário e respondemos com proposta personalizada.</p>
+<footer id="contactos" class="footer reveal"><div class="container grid three">
+  <div><img src="assets/img/logo-footer.png" srcset="assets/img/logo-footer@2x.png 2x" class="logo" alt="MC Music" loading="lazy"><p>© <span id="ano">2026</span> MC Music</p></div>
+  <div><h3>Localização</h3><p>Travessa da Várzea<br>3500-886 Viseu</p></div>
+  <div><h3>Contacto</h3><p><a href="mailto:geral@grupomcmusic.com">geral@grupomcmusic.com</a><br><a href="tel:+351933720090">933 720 090</a><br><a href="https://wa.me/351933720090" target="_blank" rel="noopener">WhatsApp</a></p></div>
+</div></footer>
 
-        <!-- ACTION: Trocar o endpoint por FormSubmit/Formspree/Netlify (ver README) -->
-        <form id="quote-form" method="POST" action="" novalidate>
-          <div class="grid-form">
-            <label>Nome*
-              <input type="text" name="nome" placeholder="O teu nome" required>
-            </label>
-            <label>Email*
-              <input type="email" name="email" placeholder="email@exemplo.pt" required>
-            </label>
-            <label>Contacto*
-              <input type="tel" name="telefone" placeholder="+351 ..." required>
-            </label>
-            <label>Data do Evento*
-              <input type="date" name="data" required>
-            </label>
-            <label>Localidade*
-              <input type="text" name="localidade" placeholder="Cidade/Concelho" required>
-            </label>
-            <label>Mensagem
-              <textarea name="mensagem" rows="4" placeholder="Tipo de evento, horário, necessidades técnicas..."></textarea>
-            </label>
-            <!-- Honeypot anti-spam -->
-            <input type="text" name="_website" class="hp" tabindex="-1" autocomplete="off">
-          </div>
+<a class="whats" href="https://wa.me/351933720090?text=Olá%20MC%20Music!%20Quero%20pedir%20orçamento%20para%20um%20evento." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M19.11 17.56c-.27.15-1.53.8-1.77.89-.24.09-.42.14-.6-.14-.18-.27-.69-.89-.85-1.07-.15-.18-.3-.2-.57-.07-.27.14-1.15.42-2.2-1.05-.78-1.1-1.05-1.9-1.17-2.21-.12-.31 0-.48.14-.63.14-.14.31-.36.46-.54.15-.18.2-.31.3-.52.09-.2.04-.39-.02-.55-.06-.15-.6-1.44-.82-1.98-.22-.53-.44-.46-.6-.46-.15 0-.33-.02-.5-.02-.18 0-.46.07-.7.33-.24.27-.92.9-.92 2.2s.94 2.55 1.07 2.73c.13.18 1.86 2.84 4.51 3.98.63.27 1.12.43 1.5.5.63.2 1.2.17 1.65.1.5-.08 1.53-.62 1.75-1.22.22-.6.22-1.12.15-1.22-.07-.1-.25-.17-.52-.02zM16 3a13 13 0 1 0 0 26 13 13 0 0 0 0-26zm7.61 20.42c-.32.9-1.87 1.74-2.6 1.85-.66.1-1.51.14-2.44-.15-2.83-.9-4.65-3.14-4.8-3.29-.14-.15-1.14-1.52-1.14-2.9 0-1.38.72-2.05.97-2.33.25-.28.56-.35.75-.35.18 0 .37 0 .52.01.17.01.39-.06.61.46.22.53.75 1.82.81 1.95.06.13.1.3.02.48-.07.17-.1.28-.21.43-.1.15-.22.33-.31.44-.1.11-.2.23-.08.45.12.23.54.89 1.17 1.44.8.71 1.47.93 1.7 1.03.23.1.37.09.51-.05.14-.14.59-.48.75-.65.16-.17.31-.14.52-.06.21.08 1.35.64 1.58.76.23.12.38.17.44.26.06.09.06.52-.25 1.42z"/></svg></a>
 
-          <label class="consent">
-            <input type="checkbox" id="consent" required>
-            Concordo em ser contactado pela MC Music com base neste pedido.
-          </label>
+<div id="successPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+  <div class="popup-inner glass">
+    <img src="assets/img/logo-nav.png" alt="MC Music" class="popup-logo">
+    <h3 id="popupTitle">Mensagem enviada ✅</h3>
+    <p>Obrigado pelo seu contacto!<br>Recebemos o seu pedido, vamos responder o mais breve possível.</p>
+    <button type="button" class="btn btn-primary" id="popupClose">Ok, continuar</button>
+  </div>
+</div>
 
-          <div class="form-actions">
-            <button type="submit" class="btn">Enviar pedido</button>
-            <p id="form-status" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> MC Music. Todos os direitos reservados.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/form.js"></script>
+</body></html>
