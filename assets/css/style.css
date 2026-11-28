@@ -159,7 +159,7 @@ input[type="date"]{color-scheme:dark}
 .hp{display:none}
 
 /* ---------- Rodapé ---------- */
-.footer{margin-top:20px;padding:44px 0;background:rgba(20,10,50,.35);border-top:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+.footer{margin-top:20px;padding:44px 0 110px;background:rgba(20,10,50,.35);border-top:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
 .footer h3{font-size:1rem;margin:0 0 .6rem}
 .footer p{color:var(--muted);margin:0}
 .footer .logo{max-height:120px;width:auto;margin-bottom:8px}
