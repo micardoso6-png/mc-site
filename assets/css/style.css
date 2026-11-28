@@ -233,3 +233,19 @@ input[type="date"]{color-scheme:dark}
   background:linear-gradient(135deg,rgba(255,79,216,.28),rgba(123,92,255,.28));border:1px solid rgba(255,255,255,.25)}
 .years-badge strong{font-size:2rem;font-weight:800;line-height:1;background:linear-gradient(135deg,#ff8be6,#8fd0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .years-badge span{font-size:.85rem;line-height:1.25;color:#efeaff;font-weight:500}
+
+/* ---------- Agenda ---------- */
+.agenda{padding-top:56px;padding-bottom:24px}
+.agenda-box{position:relative;overflow:hidden;padding:32px 28px;border-radius:var(--radius);text-align:center;
+  background:linear-gradient(135deg,rgba(255,79,216,.55),rgba(123,92,255,.55) 55%,rgba(63,169,245,.55));
+  border:1px solid rgba(255,255,255,.28);box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 24px 48px rgba(15,5,45,.35)}
+.agenda-box h2{margin:.3rem 0 1.2rem}
+.agenda-list{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:900px}
+.agenda-list li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 10px;border-radius:18px;
+  background:rgba(20,10,50,.28);border:1px solid rgba(255,255,255,.2)}
+.ag-date{display:flex;flex-direction:column;align-items:center;line-height:1;text-transform:uppercase;font-size:.8rem;font-weight:600;letter-spacing:.12em;color:#efeaff}
+.ag-date strong{font-size:2.2rem;font-weight:800;letter-spacing:0;color:#fff;margin-bottom:4px}
+.ag-place{font-weight:600;font-size:1rem}
+.agenda-cta{margin:1.3rem 0 0;color:#efeaff}
+.agenda-cta a{color:#fff;font-weight:600;text-decoration:underline}
+@media(max-width:700px){.agenda-list{grid-template-columns:1fr 1fr}.agenda-box{padding:26px 16px}}

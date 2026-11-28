@@ -25,3 +25,12 @@ document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{
 
 // Ano atual no rodapé
 const anoEl=document.getElementById('ano');if(anoEl)anoEl.textContent=new Date().getFullYear();
+
+// Agenda: esconde espetáculos que já passaram (e a secção, se não houver nenhum)
+(function(){
+  const box=document.getElementById('agenda');if(!box)return;
+  const hoje=new Date();hoje.setHours(0,0,0,0);
+  const itens=[...box.querySelectorAll('.agenda-list li')];
+  itens.forEach(li=>{const d=new Date(li.dataset.date+'T00:00:00');if(d<hoje)li.remove();});
+  if(!box.querySelector('.agenda-list li')){box.remove();document.querySelector('a[href="#agenda"]')?.remove();}
+})();
