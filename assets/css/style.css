@@ -235,23 +235,23 @@ input[type="date"]{color-scheme:dark}
 .years-badge span{font-size:.85rem;line-height:1.25;color:#efeaff;font-weight:500}
 
 /* ---------- Agenda (sobre as fotos) ---------- */
-.agenda-float{position:absolute;left:0;right:0;top:120px;z-index:3;display:flex;justify-content:flex-end;pointer-events:none}
-.agenda-card{pointer-events:auto;width:250px;padding:14px 14px 10px;border-radius:20px;
-  background:linear-gradient(150deg,rgba(255,79,216,.62),rgba(123,92,255,.58) 55%,rgba(63,169,245,.55));
-  -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
-  border:1px solid rgba(255,255,255,.32);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 18px 40px rgba(15,5,45,.45)}
-.ag-title{display:block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px 2px;color:#fff}
+.agenda-float{position:absolute;left:0;right:0;top:118px;z-index:3;display:flex;justify-content:flex-end;pointer-events:none}
+.agenda-card{pointer-events:auto;width:200px;padding:10px 12px 6px;border-radius:16px;
+  background:linear-gradient(150deg,rgba(255,79,216,.28),rgba(123,92,255,.24) 55%,rgba(63,169,245,.22));
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  border:1px solid rgba(255,255,255,.25);box-shadow:0 10px 24px rgba(15,5,45,.25);text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.ag-title{display:block;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 4px 1px;color:#fff}
 .agenda-list{list-style:none;margin:0;padding:0}
-.agenda-list li{display:flex;align-items:center;gap:12px;padding:7px 2px;border-top:1px solid rgba(255,255,255,.22)}
-.ag-date{display:flex;align-items:baseline;gap:3px;min-width:56px;text-transform:uppercase;font-size:.68rem;font-weight:700;letter-spacing:.08em;color:#f3eeff}
-.ag-date strong{font-size:1.35rem;font-weight:800;letter-spacing:0;color:#fff}
-.ag-place{font-weight:600;font-size:.92rem;line-height:1.2}
+.agenda-list li{display:flex;align-items:center;gap:8px;padding:4px 1px;border-top:1px solid rgba(255,255,255,.18)}
+.ag-date{display:flex;align-items:baseline;gap:2px;min-width:44px;text-transform:uppercase;font-size:.58rem;font-weight:700;letter-spacing:.06em;color:#f3eeff}
+.ag-date strong{font-size:1.05rem;font-weight:800;letter-spacing:0;color:#fff}
+.ag-place{font-weight:600;font-size:.8rem;line-height:1.15}
 @media(max-width:900px){
-  .agenda-float{top:100px}
-  .agenda-card{width:178px;padding:10px 11px 6px;border-radius:16px}
-  .ag-title{font-size:.6rem;margin-bottom:5px}
-  .agenda-list li{gap:8px;padding:5px 1px}
-  .ag-date{min-width:44px;font-size:.58rem}
-  .ag-date strong{font-size:1.1rem}
-  .ag-place{font-size:.8rem}
+  .agenda-float{top:98px}
+  .agenda-card{width:142px;padding:7px 8px 3px;border-radius:12px}
+  .ag-title{font-size:.5rem;margin-bottom:2px}
+  .agenda-list li{gap:5px;padding:3px 0}
+  .ag-date{min-width:34px;font-size:.5rem}
+  .ag-date strong{font-size:.88rem}
+  .ag-place{font-size:.68rem}
 }
