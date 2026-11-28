@@ -13,6 +13,8 @@ export default async (req) => {
   const texto = [
     '🎤 Novo pedido de orçamento — MC Music',
     `Nome: ${nome}`,
+    `Evento: ${d.tipo_evento || '—'}`,
+    `Pessoas: ${d.pessoas || '—'}`,
     `Data: ${d.data_evento || '—'}`,
     `Local: ${d.localidade || '—'}`,
     `Telefone: ${d.telefone || '—'}`,
