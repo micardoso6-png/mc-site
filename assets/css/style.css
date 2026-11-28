@@ -144,18 +144,14 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin:.2rem 0 1rem}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
 .field label{font-size:.88rem;font-weight:500;color:#efeaff}
-.form-box input:not([type=checkbox]),.form-box textarea,.form-box select{
+.form-box input:not([type=checkbox]),.form-box textarea{
   width:100%;font:inherit;font-size:16px;color:#fff;
   background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;
   padding:13px 15px;outline:none;transition:border-color .2s, box-shadow .2s, background .2s}
 .form-box input::placeholder,.form-box textarea::placeholder{color:rgba(255,255,255,.55)}
-.form-box input:hover,.form-box textarea:hover,.form-box select:hover{border-color:rgba(255,255,255,.35)}
-.form-box input:focus,.form-box textarea:focus,.form-box select:focus{background:rgba(255,255,255,.13);border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,79,216,.22)}
+.form-box input:hover,.form-box textarea:hover{border-color:rgba(255,255,255,.35)}
+.form-box input:focus,.form-box textarea:focus{background:rgba(255,255,255,.13);border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,79,216,.22)}
 .form-box textarea{resize:vertical}
-.form-box select{appearance:none;-webkit-appearance:none;color-scheme:dark;cursor:pointer;padding-right:40px;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:right 16px center}
-.form-box select option{background:#1d1240;color:#fff}
 input[type="date"]{color-scheme:dark}
 .consent{display:flex;align-items:center;gap:10px;margin:6px 0 18px;font-size:.9rem;color:#efeaff}
 .consent input{width:18px;height:18px;accent-color:var(--pink);flex-shrink:0}

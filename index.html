@@ -96,11 +96,10 @@
     <input type="hidden" name="form-name" value="orcamento">
     <input type="hidden" name="subject" value="📩 Pedido de orçamento – Site MC Music">
     <p class="hp" hidden><label>Não preencher: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-    <div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" autocomplete="name" required></div>
-    <div class="row"><div class="field"><label for="tipo_evento">Tipo de evento *</label><select id="tipo_evento" name="tipo_evento" required><option value="" disabled selected>Escolha…</option><option>Festa / Arraial</option><option>Casamento</option><option>Aniversário / Festa privada</option><option>Evento de empresa</option><option>Outro</option></select></div><div class="field"><label for="pessoas">Nº de pessoas (aprox.)</label><select id="pessoas" name="pessoas"><option value="" selected>Não sei ainda</option><option>Até 100</option><option>100 a 300</option><option>300 a 1000</option><option>Mais de 1000</option></select></div></div>
+    <div class="row"><div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" autocomplete="given-name" required></div><div class="field"><label for="sobrenome">Sobrenome</label><input id="sobrenome" name="sobrenome" autocomplete="family-name"></div></div>
     <div class="row"><div class="field"><label for="localidade">Localidade *</label><input id="localidade" name="localidade" required></div><div class="field"><label for="data_evento">Data do evento *</label><input id="data_evento" type="date" name="data_evento" required></div></div>
     <div class="row"><div class="field"><label for="telefone">Telefone (opcional)</label><input id="telefone" type="tel" name="telefone" placeholder="+351 ..." autocomplete="tel"></div><div class="field"><label for="email">E-mail *</label><input id="email" type="email" name="email" autocomplete="email" required></div></div>
-    <div class="field"><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Horário, duração, se precisa de palco, som e luz…" required></textarea></div>
+    <div class="field"><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Tipo de evento, horário, público previsto" required></textarea></div>
     <label class="consent"><input type="checkbox" name="consentimento" value="sim" required> Autorizo o contacto para resposta ao meu pedido.</label>
     <button type="submit" class="btn btn-primary">Pedir orçamento</button>
   </form>
